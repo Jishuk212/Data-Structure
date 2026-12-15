@@ -26,7 +26,7 @@ int main()
     cin >> n;
     if (isPrime(n, 2))
     {
-        cout << n << " is a prime number.\n";
+        cout << n << " is a prime number. \n";
     }
     else
     {
