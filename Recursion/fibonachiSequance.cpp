@@ -10,7 +10,7 @@ int fibonachiSequence(int n)
 }
 int main()
 {
-    int n = 45;
+    int n = 10;
     cout << fibonachiSequence(n) << " ";
     return 0;
 }
