@@ -1,18 +1,24 @@
+
 class Solution
 {
 public:
-    vector<int> twoSum(vector<int> &nums, int target)
+    int getDecimalValue(ListNode *head)
     {
-        unordered_map<int, int> map;
-        for (int i = 0; i < nums.size(); i++)
+        int arr[30];
+        int n = 0;
+        while (head != NULL)
         {
-            int need = target - nums[i];
-            if (map.find(need) != map.end())
-            {
-                return {map[need], i};
-            }
-            map[nums[i]] = i;
+            arr[n] = head->val;
+            n = n + 1;
+            head = head->next;
         }
-        return {};
+        int m = 1;
+        int result = 0;
+        for (int i = n - 1; i >= 0; i--)
+        {
+            result += arr[i] * m;
+            m = m * 2;
+        }
+        return result;
     }
 };
